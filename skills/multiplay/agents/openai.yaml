@@ -1,0 +1,4 @@
+interface:
+  display_name: "MultiPlay"
+  short_description: "跨客户端核对双端作品、恢复任务并将正式发布交给用户本人"
+  default_prompt: "使用 $multiplay 核对本地任务和已验收版本，说明下一步。"

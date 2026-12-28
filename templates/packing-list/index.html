@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>出行清单</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;color:#143f35;background:#f8f6ef;font:18px/1.5 system-ui,sans-serif;padding:calc(32px + env(safe-area-inset-top)) 24px calc(32px + env(safe-area-inset-bottom))}
+main{max-width:440px;margin:0 auto}
+header,footer{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{border-bottom:2px solid;padding-bottom:20px}
+h1{font-size:32px;letter-spacing:.06em;margin:0}
+output{font-weight:bold;font-variant-numeric:tabular-nums}
+label{display:flex;align-items:center;min-height:68px;gap:16px;border-bottom:1px solid #ccd5ca;cursor:pointer}
+input{width:24px;height:24px;accent-color:#216b54;margin:0}
+input:checked+span{color:#5e726b;text-decoration:line-through}
+footer{margin-top:24px;font-size:16px}
+button{padding:11px 20px;border:0;border-radius:6px;background:#18543f;color:white;font:inherit;cursor:pointer}
+button:disabled{background:#d9e2dc;color:#4c655b;cursor:default}
+</style>
+<main>
+<header><h1>出行清单</h1><output id="count" aria-live="polite"></output></header>
+<form>
+<label><input type="checkbox"><span>身份证件</span></label>
+<label><input type="checkbox"><span>手机与充电线</span></label>
+<label><input type="checkbox"><span>钥匙</span></label>
+<label><input type="checkbox"><span>水杯</span></label>
+<label><input type="checkbox"><span>雨伞</span></label>
+</form>
+<footer><span id="tip"></span><button type="button">清空</button></footer>
+</main>
+<script>
+const items = Array.from(document.querySelectorAll('input'));
+const button = document.querySelector('button');
+function render() {
+  const done = items.filter(item => item.checked).length;
+  document.querySelector('#count').textContent = done + ' / ' + items.length;
+  document.querySelector('#tip').textContent = done === items.length ? '准备好了，出发吧！' : '还有 ' + (items.length - done) + ' 项';
+  button.disabled = done === 0;
+}
+document.querySelector('form').addEventListener('change', render);
+button.addEventListener('click', () => { items.forEach(item => { item.checked = false; }); render(); });
+window.addEventListener('pageshow', render);
+render();
+</script>
+</html>

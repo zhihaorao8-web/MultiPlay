@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 296" width="1120" height="296" role="img" aria-labelledby="title desc">
+  <title id="title">MultiPlay</title>
+  <desc id="desc">一份出行清单，共享业务逻辑，分别适配抖音和小红书。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#101b32"/><stop offset="1" stop-color="#113c42"/></linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.2" fill="#bdfde5" opacity=".19"/></pattern>
+    <g id="phone">
+      <rect width="134" height="230" rx="24" fill="#0c1828" stroke="#61838b" stroke-width="2"/>
+      <rect x="7" y="7" width="120" height="216" rx="18" fill="currentColor"/>
+      <path d="M53 16h28" stroke="#0c1828" stroke-width="6" stroke-linecap="round"/>
+      <path d="M23 43h53M23 56h85" stroke="#20404a" stroke-width="6" stroke-linecap="round"/>
+      <path d="M23 110h88M23 137h88M23 164h88M23 191h88" stroke="#fff" stroke-width="22" stroke-linecap="round"/>
+      <path d="M22 110l4 4 7-9m-11 32 4 4 7-9" fill="none" stroke="#12836e" stroke-width="3"/>
+      <path d="M44 110h42M44 137h27M44 164h48M44 191h35" stroke="#779393" stroke-width="5" stroke-linecap="round"/>
+      <path d="M23 159h10v10H23zM23 186h10v10H23z" stroke="#779393" fill="none"/>
+    </g>
+  </defs>
+  <rect width="1120" height="296" rx="22" fill="url(#bg)"/>
+  <rect x="515" width="605" height="296" rx="22" fill="url(#dots)"/>
+  <g font-family="Segoe UI,Arial,sans-serif" fill="#f4fffc">
+    <text x="60" y="68" fill="#77e8c9" font-size="17" letter-spacing="4" font-weight="600">CLI   /   MCP   /   SKILL</text>
+    <text x="55" y="163" font-size="90" font-weight="700" letter-spacing="-4">MultiPlay</text>
+    <text x="60" y="227" font-size="26" font-family="Microsoft YaHei,PingFang SC,sans-serif">一份业务逻辑，双端独立体验</text>
+  </g>
+  <g fill="none" stroke="#76e6c6" stroke-width="3">
+    <path d="M595 148h39q18 0 18-18V88q0-16 16-16h65M652 148v60q0 16 16 16h278"/>
+    <rect x="518" y="113" width="78" height="70" rx="18" fill="#13394a"/>
+    <path d="M546 136l-12 12 12 12m21-24 12 12-12 12m-5-31-10 38" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="652" cy="148" r="6" fill="#76e6c6"/>
+  </g>
+  <g transform="translate(708 24) rotate(-6 67 115)">
+    <use href="#phone" color="#dcf5ed"/>
+    <path d="M24 80h16m18 0h16m18 0h16" stroke="#218877" stroke-width="15" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(890 43) rotate(6 67 115)">
+    <use href="#phone" color="#fff1e6"/>
+    <rect x="17" y="70" width="74" height="20" rx="7" fill="#fff"/>
+    <circle cx="105" cy="80" r="11" fill="#e46950"/>
+    <path d="M100 80h10m-5-5v10" stroke="white" stroke-width="2"/>
+  </g>
+</svg>

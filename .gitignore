@@ -1,0 +1,47 @@
+# Local workspace, client settings and platform state
+.local/
+.multiplay/
+*.access.json
+*.snapshot.json
+.codex/
+.agents/
+.idea/
+.vscode/
+*.local
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local databases, including SQLite journals
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+
+# Dependencies and generated output
+node_modules/
+.pnpm-store/
+dist/
+build/
+coverage/
+*.tsbuildinfo
+__pycache__/
+*.pyc
+.cache/
+artifacts/
+logs/
+*.log
+*.tgz
+*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
+Desktop.ini

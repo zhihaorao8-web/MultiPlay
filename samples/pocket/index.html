@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>一页月账</title>
+<link href="app/style.css" rel="stylesheet">
+<script defer src="app/book.js"></script>
+</head>
+<body>
+<header><h1>一页月账</h1><small>本机独立保存</small></header>
+<p role="status"></p>
+<nav><button id="prev">上月</button><b id="month"></b><button id="next">下月</button></nav>
+<section aria-live="polite">本月结余<strong id="balance"></strong><div id="total"></div><div id="summary"></div></section>
+<form>
+  <select aria-label="收支" id="kind"><option>支出</option><option>收入</option></select>
+  <select aria-label="分类" id="category"></select>
+  <output aria-label="金额">0 元</output>
+  <div id="keys"></div>
+  <button id="save">记一笔</button><button type="button" id="cancel" hidden>取消修改</button>
+</form>
+<h2>当月明细</h2><ul></ul>
+</body>
+</html>

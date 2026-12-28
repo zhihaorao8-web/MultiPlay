@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <title>出行清单</title>
+  <link href="app/style.css" rel="stylesheet">
+  <script defer src="app/list.js"></script>
+</head>
+<body>
+  <main inert>
+    <header><span>行前准备</span><output id="count" aria-live="polite"></output></header>
+    <h1>出行清单</h1>
+    <progress aria-label="装包进度" max="1" value="0"></progress>
+    <form>
+      <input aria-label="物品名称" placeholder="还要带什么？" maxlength="40" required autocomplete="off">
+      <button>添加</button>
+    </form>
+    <nav><button id="rain">＋ 雨伞</button><button id="clear" disabled>全部清空</button></nav>
+    <ul></ul>
+    <p id="empty">清单还是空的，先加一件物品吧。</p>
+    <p role="status"></p>
+  </main>
+</body>
+</html>

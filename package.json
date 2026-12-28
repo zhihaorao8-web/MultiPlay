@@ -1,0 +1,31 @@
+{
+  "name": "multiplay",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.34.10",
+  "engines": { "node": ">=22.20.0" },
+  "bin": {
+    "multiplay": "./dist/cli.js",
+    "multiplay-mcp": "./dist/mcp.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "multiplay": "node dist/cli.js",
+    "mcp": "node dist/mcp.js",
+    "test": "tsc -p tsconfig.json && node --test test/*.test.mjs",
+    "check:codex": "node scripts/check-codex.mjs",
+    "check:clients": "python -B scripts/check-clients.py",
+    "check:beginners": "python -B scripts/check-beginners.py",
+    "check:template": "python -B scripts/check-template.py",
+    "package:local": "python -B scripts/package-local.py"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.32.3",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "typescript": "5.9.3"
+  }
+}

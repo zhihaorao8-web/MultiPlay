@@ -1,0 +1,9 @@
+*{box-sizing:border-box}
+body{background:#101f30;color:#f9edd2;max-width:480px;margin:auto;padding:18px;font:17px/1.6 system-ui}
+header{display:flex;align-items:center;justify-content:space-between;color:#b9e4db}
+canvas{display:block;width:100%;border-radius:55% 55% 8px 8px;margin-top:12px}
+h1{margin:14px 0 0;font: bold 27px serif}
+p{margin:10px 0 16px}
+button{width:100%;padding:12px;border:1px solid #91beb8;color:#ceede1;background:transparent;border-radius:12px;margin-bottom:10px;font:inherit;touch-action:manipulation}
+button:first-child{background:#f8cb83;color:#102536;border:none}
+[role=status]{color:#f8cb83}
